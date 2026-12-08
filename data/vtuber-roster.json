@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-01T17:31:15.742Z",
+  "syncedAt": "2026-12-08T18:01:12.991Z",
   "report": [
     {
       "agency": "hololive",
@@ -991,18 +991,6 @@
       "agency": "nijisanji"
     },
     {
-      "id": "UCsg-YqdqQ-KFF0LNk23BY4A",
-      "name": "樋口楓",
-      "enName": "Higuchi Kaede",
-      "unit": "",
-      "birthday": "",
-      "debut": "2018-02-01",
-      "fanName": "楓組",
-      "color": "#fbaf71",
-      "page": "https://www.nijisanji.jp/talents/l/kaede-higuchi",
-      "agency": "nijisanji"
-    },
-    {
       "id": "UCHVXbQzkl3rDfsXWo8xi2qw",
       "name": "アンジュ・カトリーナ",
       "enName": "Ange Katrina",
@@ -1012,6 +1000,18 @@
       "fanName": "賢者キッズ（非公式：FCL）",
       "color": "#c83c35",
       "page": "https://www.nijisanji.jp/talents/l/ange-katrina",
+      "agency": "nijisanji"
+    },
+    {
+      "id": "UCsg-YqdqQ-KFF0LNk23BY4A",
+      "name": "樋口楓",
+      "enName": "Higuchi Kaede",
+      "unit": "",
+      "birthday": "",
+      "debut": "2018-02-01",
+      "fanName": "楓組",
+      "color": "#fbaf71",
+      "page": "https://www.nijisanji.jp/talents/l/kaede-higuchi",
       "agency": "nijisanji"
     },
     {
@@ -1567,18 +1567,6 @@
       "agency": "nijisanji"
     },
     {
-      "id": "UC6WFKwYptsxVue56Lx218vg",
-      "name": "小柳ロウ",
-      "enName": "Koyanagi Rou",
-      "unit": "",
-      "birthday": "11-25",
-      "debut": "2023-04-26",
-      "fanName": "ロウルフ",
-      "color": "#5a5faa",
-      "page": "https://www.nijisanji.jp/talents/l/rou-koyanagi",
-      "agency": "nijisanji"
-    },
-    {
       "id": "UCgZ0pH7j6c9z-pkOG3PYw1Q",
       "name": "星導ショウ",
       "enName": "Hoshirube Sho",
@@ -1588,6 +1576,18 @@
       "fanName": "インショウ派",
       "color": "#a58cdc",
       "page": "https://www.nijisanji.jp/talents/l/sho-hoshirube",
+      "agency": "nijisanji"
+    },
+    {
+      "id": "UC6WFKwYptsxVue56Lx218vg",
+      "name": "小柳ロウ",
+      "enName": "Koyanagi Rou",
+      "unit": "",
+      "birthday": "11-25",
+      "debut": "2023-04-26",
+      "fanName": "ロウルフ",
+      "color": "#5a5faa",
+      "page": "https://www.nijisanji.jp/talents/l/rou-koyanagi",
       "agency": "nijisanji"
     },
     {
@@ -2191,18 +2191,6 @@
       "agency": "nijisanji"
     },
     {
-      "id": "UCpYf6C9QsP_BRf97vLuXlIA",
-      "name": "ベンタクロウ ブリンガー",
-      "enName": "Vantacrow Bringer",
-      "unit": "NIJISANJI EN",
-      "birthday": "",
-      "debut": "2023-06-22",
-      "fanName": "",
-      "color": "#8728e1",
-      "page": "https://www.nijisanji.jp/talents/l/vantacrow-bringer",
-      "agency": "nijisanji"
-    },
-    {
       "id": "UCiA-trSZfB0i92V_-dyDqBw",
       "name": "倉持めると",
       "enName": "Kuramochi Meruto",
@@ -2212,6 +2200,18 @@
       "fanName": "めるねいと",
       "color": "#EB4682",
       "page": "https://www.nijisanji.jp/talents/l/meruto-kuramochi",
+      "agency": "nijisanji"
+    },
+    {
+      "id": "UCpYf6C9QsP_BRf97vLuXlIA",
+      "name": "ベンタクロウ ブリンガー",
+      "enName": "Vantacrow Bringer",
+      "unit": "NIJISANJI EN",
+      "birthday": "",
+      "debut": "2023-06-22",
+      "fanName": "",
+      "color": "#8728e1",
+      "page": "https://www.nijisanji.jp/talents/l/vantacrow-bringer",
       "agency": "nijisanji"
     },
     {
@@ -2263,18 +2263,6 @@
       "agency": "nijisanji"
     },
     {
-      "id": "UCllKI7VjyANuS1RXatizfLQ",
-      "name": "山神カルタ",
-      "enName": "Yamagami Karuta",
-      "unit": "",
-      "birthday": "08-11",
-      "debut": "2019-10-17",
-      "fanName": "かるたっこ",
-      "color": "#384b5a",
-      "page": "https://www.nijisanji.jp/talents/l/karuta-yamagami",
-      "agency": "nijisanji"
-    },
-    {
       "id": "UCkQ8i_cz0prqdo9jj__L93Q",
       "name": "酒寄颯馬",
       "enName": "Sakayori Soma",
@@ -2284,6 +2272,18 @@
       "fanName": "",
       "color": "#BA6EA5",
       "page": "https://www.nijisanji.jp/talents/l/soma-sakayori",
+      "agency": "nijisanji"
+    },
+    {
+      "id": "UCllKI7VjyANuS1RXatizfLQ",
+      "name": "山神カルタ",
+      "enName": "Yamagami Karuta",
+      "unit": "",
+      "birthday": "08-11",
+      "debut": "2019-10-17",
+      "fanName": "かるたっこ",
+      "color": "#384b5a",
+      "page": "https://www.nijisanji.jp/talents/l/karuta-yamagami",
       "agency": "nijisanji"
     },
     {
@@ -2347,18 +2347,6 @@
       "agency": "nijisanji"
     },
     {
-      "id": "UCWz0CSYCxf4MhRKPDm220AQ",
-      "name": "神田笑一",
-      "enName": "Kanda Shoichi",
-      "unit": "",
-      "birthday": "03-05",
-      "debut": "2018-08-09",
-      "fanName": "無し（彼らは自分のことを「トマト」と思っているらしい）",
-      "color": "#F4D35B",
-      "page": "https://www.nijisanji.jp/talents/l/shoichi-kanda",
-      "agency": "nijisanji"
-    },
-    {
       "id": "UCRcLAVTbmx2-iNcXSsupdNA",
       "name": "来栖夏芽",
       "enName": "Kurusu Natsume",
@@ -2368,18 +2356,6 @@
       "fanName": "なつめいと",
       "color": "#8AD1EF",
       "page": "https://www.nijisanji.jp/talents/l/natsume-kurusu",
-      "agency": "nijisanji"
-    },
-    {
-      "id": "UCy91xBlY_Brh3bnHxKtjrrg",
-      "name": "ドッピオ ドロップサイト",
-      "enName": "Doppio Dropscythe",
-      "unit": "NIJISANJI EN",
-      "birthday": "",
-      "debut": "2022-12-06",
-      "fanName": "",
-      "color": "#a50082",
-      "page": "https://www.nijisanji.jp/talents/l/doppio-dropscythe",
       "agency": "nijisanji"
     },
     {
@@ -2395,15 +2371,27 @@
       "agency": "nijisanji"
     },
     {
-      "id": "UClrQ7xhRBxS_v_-WuudGKmA",
-      "name": "鏑木ろこ",
-      "enName": "Kaburaki Roco",
+      "id": "UCWz0CSYCxf4MhRKPDm220AQ",
+      "name": "神田笑一",
+      "enName": "Kanda Shoichi",
       "unit": "",
-      "birthday": "07-18",
-      "debut": "2023-01-16",
-      "fanName": "アミューズメイト",
-      "color": "#198CAA",
-      "page": "https://www.nijisanji.jp/talents/l/roco-kaburaki",
+      "birthday": "03-05",
+      "debut": "2018-08-09",
+      "fanName": "無し（彼らは自分のことを「トマト」と思っているらしい）",
+      "color": "#F4D35B",
+      "page": "https://www.nijisanji.jp/talents/l/shoichi-kanda",
+      "agency": "nijisanji"
+    },
+    {
+      "id": "UCy91xBlY_Brh3bnHxKtjrrg",
+      "name": "ドッピオ ドロップサイト",
+      "enName": "Doppio Dropscythe",
+      "unit": "NIJISANJI EN",
+      "birthday": "",
+      "debut": "2022-12-06",
+      "fanName": "",
+      "color": "#a50082",
+      "page": "https://www.nijisanji.jp/talents/l/doppio-dropscythe",
       "agency": "nijisanji"
     },
     {
@@ -2416,6 +2404,18 @@
       "fanName": "りこりすと",
       "color": "#FFE36C",
       "page": "https://www.nijisanji.jp/talents/l/riko-shiga",
+      "agency": "nijisanji"
+    },
+    {
+      "id": "UClrQ7xhRBxS_v_-WuudGKmA",
+      "name": "鏑木ろこ",
+      "enName": "Kaburaki Roco",
+      "unit": "",
+      "birthday": "07-18",
+      "debut": "2023-01-16",
+      "fanName": "アミューズメイト",
+      "color": "#198CAA",
+      "page": "https://www.nijisanji.jp/talents/l/roco-kaburaki",
       "agency": "nijisanji"
     },
     {
@@ -2455,18 +2455,6 @@
       "agency": "nijisanji"
     },
     {
-      "id": "UCKpKC3M5fkcEvtOr06dmYlA",
-      "name": "ユウ Q ウィルソン",
-      "enName": "Yu Q. Wilson",
-      "unit": "NIJISANJI EN",
-      "birthday": "",
-      "debut": "2023-06-22",
-      "fanName": "",
-      "color": "#f5eb28",
-      "page": "https://www.nijisanji.jp/talents/l/yu-q-wilson",
-      "agency": "nijisanji"
-    },
-    {
       "id": "UCEFOogmvTTcCaO8Qe0I8-tg",
       "name": "ケイリクス・デボネア",
       "enName": "Kaelix Debonair",
@@ -2476,6 +2464,18 @@
       "fanName": "",
       "color": "#CDCD00",
       "page": "https://www.nijisanji.jp/talents/l/kaelix-debonair",
+      "agency": "nijisanji"
+    },
+    {
+      "id": "UCKpKC3M5fkcEvtOr06dmYlA",
+      "name": "ユウ Q ウィルソン",
+      "enName": "Yu Q. Wilson",
+      "unit": "NIJISANJI EN",
+      "birthday": "",
+      "debut": "2023-06-22",
+      "fanName": "",
+      "color": "#f5eb28",
+      "page": "https://www.nijisanji.jp/talents/l/yu-q-wilson",
       "agency": "nijisanji"
     },
     {
@@ -2551,18 +2551,6 @@
       "agency": "nijisanji"
     },
     {
-      "id": "UCBi8YaVyZpiKWN3_Z0dCTfQ",
-      "name": "赤羽葉子",
-      "enName": "Akabane Youko",
-      "unit": "",
-      "birthday": "04-05",
-      "debut": "2018-05-02",
-      "fanName": "しかばね",
-      "color": "#CA636C",
-      "page": "https://www.nijisanji.jp/talents/l/youko-akabane",
-      "agency": "nijisanji"
-    },
-    {
       "id": "UCxTIuegV_Vqx11ctdeezPRQ",
       "name": "神永タイガ",
       "enName": "Kaminaga Taiga",
@@ -2575,15 +2563,15 @@
       "agency": "nijisanji"
     },
     {
-      "id": "UCRWOdwLRsenx2jLaiCAIU4A",
-      "name": "雨森小夜",
-      "enName": "Amemori Sayo",
+      "id": "UCBi8YaVyZpiKWN3_Z0dCTfQ",
+      "name": "赤羽葉子",
+      "enName": "Akabane Youko",
       "unit": "",
-      "birthday": "06-11",
-      "debut": "2018-08-09",
-      "fanName": "無し",
-      "color": "#756F7D",
-      "page": "https://www.nijisanji.jp/talents/l/sayo-amemori",
+      "birthday": "04-05",
+      "debut": "2018-05-02",
+      "fanName": "しかばね",
+      "color": "#CA636C",
+      "page": "https://www.nijisanji.jp/talents/l/youko-akabane",
       "agency": "nijisanji"
     },
     {
@@ -2596,6 +2584,18 @@
       "fanName": "",
       "color": "#9FCEC9",
       "page": "https://www.nijisanji.jp/talents/l/ayato-hitotsubashi",
+      "agency": "nijisanji"
+    },
+    {
+      "id": "UCRWOdwLRsenx2jLaiCAIU4A",
+      "name": "雨森小夜",
+      "enName": "Amemori Sayo",
+      "unit": "",
+      "birthday": "06-11",
+      "debut": "2018-08-09",
+      "fanName": "無し",
+      "color": "#756F7D",
+      "page": "https://www.nijisanji.jp/talents/l/sayo-amemori",
       "agency": "nijisanji"
     },
     {
@@ -2683,15 +2683,15 @@
       "agency": "nijisanji"
     },
     {
-      "id": "UCufQu4q65z63IgE4cfKs1BQ",
-      "name": "語部紡",
-      "enName": "Kataribe Tsumugu",
+      "id": "UCzHiiP2r1zyTr8A1-6HtQtw",
+      "name": "山田龍一郎",
+      "enName": "Yamada Ryuichiro",
       "unit": "",
-      "birthday": "08-15",
-      "debut": "2019-01-28",
-      "fanName": "無し",
-      "color": "#07a4e3",
-      "page": "https://www.nijisanji.jp/talents/l/tsumugu-kataribe",
+      "birthday": "07-06",
+      "debut": "2026-08-27",
+      "fanName": "",
+      "color": "#82acc8",
+      "page": "https://www.nijisanji.jp/talents/l/ryuichiro-yamada",
       "agency": "nijisanji"
     },
     {
@@ -2707,6 +2707,18 @@
       "agency": "nijisanji"
     },
     {
+      "id": "UCufQu4q65z63IgE4cfKs1BQ",
+      "name": "語部紡",
+      "enName": "Kataribe Tsumugu",
+      "unit": "",
+      "birthday": "08-15",
+      "debut": "2019-01-28",
+      "fanName": "無し",
+      "color": "#07a4e3",
+      "page": "https://www.nijisanji.jp/talents/l/tsumugu-kataribe",
+      "agency": "nijisanji"
+    },
+    {
       "id": "UCmUjjW5zF1MMOhYUwwwQv9Q",
       "name": "宇志海いちご",
       "enName": "Ushimi Ichigo",
@@ -2719,15 +2731,15 @@
       "agency": "nijisanji"
     },
     {
-      "id": "UCzHiiP2r1zyTr8A1-6HtQtw",
-      "name": "山田龍一郎",
-      "enName": "Yamada Ryuichiro",
+      "id": "UC_4QF0dL-9XI9VajsNkMtmQ",
+      "name": "Rei7",
+      "enName": "Reina",
       "unit": "",
-      "birthday": "07-06",
-      "debut": "2026-08-27",
+      "birthday": "07-27",
+      "debut": "2026-04-19",
       "fanName": "",
-      "color": "#82acc8",
-      "page": "https://www.nijisanji.jp/talents/l/ryuichiro-yamada",
+      "color": "#4bb3ce",
+      "page": "https://www.nijisanji.jp/talents/l/reina",
       "agency": "nijisanji"
     },
     {
@@ -2752,18 +2764,6 @@
       "fanName": "たちつてともだち",
       "color": "#C31E5A",
       "page": "https://www.nijisanji.jp/talents/l/toto-tachitsute",
-      "agency": "nijisanji"
-    },
-    {
-      "id": "UC_4QF0dL-9XI9VajsNkMtmQ",
-      "name": "Rei7",
-      "enName": "Reina",
-      "unit": "",
-      "birthday": "07-27",
-      "debut": "2026-04-19",
-      "fanName": "",
-      "color": "#4bb3ce",
-      "page": "https://www.nijisanji.jp/talents/l/reina",
       "agency": "nijisanji"
     },
     {
@@ -2863,6 +2863,18 @@
       "agency": "nijisanji"
     },
     {
+      "id": "UCGLS7BOgNa6c03r7VYacblw",
+      "name": "水面まどか",
+      "enName": "Minamo Madoka",
+      "unit": "",
+      "birthday": "10-09",
+      "debut": "2026-01-29",
+      "fanName": "",
+      "color": "#FF8184",
+      "page": "https://www.nijisanji.jp/talents/l/madoka-minamo",
+      "agency": "nijisanji"
+    },
+    {
       "id": "UCvmppcdYf4HOv-tFQhHHJMA",
       "name": "モイラ",
       "enName": "Moira",
@@ -2884,18 +2896,6 @@
       "fanName": "ろきぺ",
       "color": "#E76186",
       "page": "https://www.nijisanji.jp/talents/l/kyoko-todoroki",
-      "agency": "nijisanji"
-    },
-    {
-      "id": "UCGLS7BOgNa6c03r7VYacblw",
-      "name": "水面まどか",
-      "enName": "Minamo Madoka",
-      "unit": "",
-      "birthday": "10-09",
-      "debut": "2026-01-29",
-      "fanName": "",
-      "color": "#FF8184",
-      "page": "https://www.nijisanji.jp/talents/l/madoka-minamo",
       "agency": "nijisanji"
     },
     {
@@ -3043,6 +3043,18 @@
       "agency": "nijisanji"
     },
     {
+      "id": "UCIxiVz8JLYTMXexmLh92S6A",
+      "name": "ぷりん・らら・もーど",
+      "enName": "Purin Lala Mode",
+      "unit": "",
+      "birthday": "02-25",
+      "debut": "2026-07-21",
+      "fanName": "",
+      "color": "#FFCEF1",
+      "page": "https://www.nijisanji.jp/talents/l/purin-lala-mode",
+      "agency": "nijisanji"
+    },
+    {
       "id": "UCQYwIUCLqFoin7lHKmePjJw",
       "name": "クララ チャームウッド",
       "enName": "Klara Charmwood",
@@ -3076,18 +3088,6 @@
       "fanName": "",
       "color": "#558e8d",
       "page": "https://www.nijisanji.jp/talents/l/rayon",
-      "agency": "nijisanji"
-    },
-    {
-      "id": "UCIxiVz8JLYTMXexmLh92S6A",
-      "name": "ぷりん・らら・もーど",
-      "enName": "Purin Lala Mode",
-      "unit": "",
-      "birthday": "02-25",
-      "debut": "2026-07-21",
-      "fanName": "",
-      "color": "#FFCEF1",
-      "page": "https://www.nijisanji.jp/talents/l/purin-lala-mode",
       "agency": "nijisanji"
     },
     {
