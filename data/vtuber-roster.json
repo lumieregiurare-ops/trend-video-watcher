@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-16T03:55:34.604Z",
+  "syncedAt": "2026-12-23T07:52:53.456Z",
   "report": [
     {
       "agency": "hololive",
@@ -124,6 +124,17 @@
       "agency": "hololive"
     },
     {
+      "id": "UC5CwaMl1eIgY8h02uZw7u8A",
+      "name": "星街すいせい",
+      "enName": "Hoshimachi Suisei",
+      "unit": "ホロライブ0期生",
+      "birthday": "03-22",
+      "debut": "2018-03-22",
+      "fanName": "星詠み",
+      "page": "https://hololive.hololivepro.com/talents/hoshimachi-suisei/",
+      "agency": "hololive"
+    },
+    {
       "id": "UCFTLzh12_nrtzqBPsTCqenA",
       "name": "アキ・ローゼンタール",
       "enName": "Aki Rosenthal",
@@ -132,17 +143,6 @@
       "debut": "2018-06-01",
       "fanName": "ロゼ隊",
       "page": "https://hololive.hololivepro.com/talents/aki-rosenthal/",
-      "agency": "hololive"
-    },
-    {
-      "id": "UC1CfXB_kRs3C-zaeTG3oGyg",
-      "name": "赤井はあと",
-      "enName": "Akai Haato",
-      "unit": "ホロライブ1期生",
-      "birthday": "08-10",
-      "debut": "2018-06-02",
-      "fanName": "はあとん",
-      "page": "https://hololive.hololivepro.com/talents/akai-haato/",
       "agency": "hololive"
     },
     {
@@ -165,6 +165,28 @@
       "debut": "2018-06-01",
       "fanName": "まつりす",
       "page": "https://hololive.hololivepro.com/talents/natsuiro-matsuri/",
+      "agency": "hololive"
+    },
+    {
+      "id": "UC1CfXB_kRs3C-zaeTG3oGyg",
+      "name": "赤井はあと",
+      "enName": "Akai Haato",
+      "unit": "ホロライブ1期生",
+      "birthday": "08-10",
+      "debut": "2018-06-02",
+      "fanName": "はあとん",
+      "page": "https://hololive.hololivepro.com/talents/akai-haato/",
+      "agency": "hololive"
+    },
+    {
+      "id": "UC-hM6YJuNYVAmUWxeIr9FeA",
+      "name": "さくらみこ",
+      "enName": "Sakura Miko",
+      "unit": "ホロライブ0期生",
+      "birthday": "03-05",
+      "debut": "2018-08-01",
+      "fanName": "35Ｐ",
+      "page": "https://hololive.hololivepro.com/talents/sakuramiko/",
       "agency": "hololive"
     },
     {
@@ -223,17 +245,6 @@
       "agency": "hololive"
     },
     {
-      "id": "UC-hM6YJuNYVAmUWxeIr9FeA",
-      "name": "さくらみこ",
-      "enName": "Sakura Miko",
-      "unit": "ホロライブ0期生",
-      "birthday": "03-05",
-      "debut": "2018-08-01",
-      "fanName": "35Ｐ",
-      "page": "https://hololive.hololivepro.com/talents/sakuramiko/",
-      "agency": "hololive"
-    },
-    {
       "id": "UCvaTdHTWBGv3MKj3KVqJVCw",
       "name": "猫又おかゆ",
       "enName": "Nekomata Okayu",
@@ -253,17 +264,6 @@
       "debut": "2019-04-13",
       "fanName": "ころねすきー",
       "page": "https://hololive.hololivepro.com/talents/inugami-korone/",
-      "agency": "hololive"
-    },
-    {
-      "id": "UC5CwaMl1eIgY8h02uZw7u8A",
-      "name": "星街すいせい",
-      "enName": "Hoshimachi Suisei",
-      "unit": "ホロライブ0期生",
-      "birthday": "03-22",
-      "debut": "2018-03-22",
-      "fanName": "星詠み",
-      "page": "https://hololive.hololivepro.com/talents/hoshimachi-suisei/",
       "agency": "hololive"
     },
     {
@@ -344,6 +344,39 @@
       "agency": "hololive"
     },
     {
+      "id": "UCOyYb1c43VlX9rc_lT6NKQw",
+      "name": "アユンダ・リス",
+      "enName": "Ayunda Risu",
+      "unit": "ホロライブ AREA15",
+      "birthday": "01-15",
+      "debut": "2020-04-10",
+      "fanName": "Risuners",
+      "page": "https://hololive.hololivepro.com/talents/ayunda-risu/",
+      "agency": "hololive"
+    },
+    {
+      "id": "UCP0BspO_AMEe3aQqqpo89Dg",
+      "name": "ムーナ・ホシノヴァ",
+      "enName": "Moona Hoshinova",
+      "unit": "ホロライブ AREA15",
+      "birthday": "02-15",
+      "debut": "2020-04-11",
+      "fanName": "Moonafic",
+      "page": "https://hololive.hololivepro.com/talents/moona-hoshinova/",
+      "agency": "hololive"
+    },
+    {
+      "id": "UCAoy6rzhSf4ydcYjJw3WoVg",
+      "name": "アイラニ・イオフィフティーン",
+      "enName": "Airani Iofifteen",
+      "unit": "ホロライブ AREA15",
+      "birthday": "07-15",
+      "debut": "2020-04-12",
+      "fanName": "IOFORIA",
+      "page": "https://hololive.hololivepro.com/talents/airani-iofifteen/",
+      "agency": "hololive"
+    },
+    {
       "id": "UCFKOVgVbGmX65RxO3EtH3iw",
       "name": "雪花ラミィ",
       "enName": "Yukihana Lamy",
@@ -385,6 +418,105 @@
       "debut": "2020-08-16",
       "fanName": "座員",
       "page": "https://hololive.hololivepro.com/talents/omaru-polka/",
+      "agency": "hololive"
+    },
+    {
+      "id": "UCL_qhgtOy0dy1Agp8vkySQg",
+      "name": "森カリオペ",
+      "enName": "Mori Calliope",
+      "unit": "ホロライブ -Myth-",
+      "birthday": "04-04",
+      "debut": "2020-09-12",
+      "fanName": "Dead Beats (デッドビーツ)",
+      "page": "https://hololive.hololivepro.com/talents/mori-calliope/",
+      "agency": "hololive"
+    },
+    {
+      "id": "UCHsx4Hqa-1ORjQTh9TYDhww",
+      "name": "小鳥遊キアラ",
+      "enName": "Takanashi Kiara",
+      "unit": "ホロライブ -Myth-",
+      "birthday": "07-06",
+      "debut": "2020-09-12",
+      "fanName": "KFP",
+      "page": "https://hololive.hololivepro.com/talents/takanashi-kiara/",
+      "agency": "hololive"
+    },
+    {
+      "id": "UCMwGHR0BTZuLsmjY_NT5Pwg",
+      "name": "一伊那尓栖",
+      "enName": "Ninomae Ina'nis",
+      "unit": "ホロライブ -Myth-",
+      "birthday": "05-20",
+      "debut": "2020-09-13",
+      "fanName": "Tentacult",
+      "page": "https://hololive.hololivepro.com/talents/ninomae-inanis/",
+      "agency": "hololive"
+    },
+    {
+      "id": "UCYz_5n-uDuChHtLo7My1HnQ",
+      "name": "クレイジー・オリー",
+      "enName": "Kureiji Ollie",
+      "unit": "ホロライブ holoro",
+      "birthday": "10-13",
+      "debut": "2020-12-04",
+      "fanName": "ZOMRADE",
+      "page": "https://hololive.hololivepro.com/talents/kureiji-ollie/",
+      "agency": "hololive"
+    },
+    {
+      "id": "UC727SQYUvx5pDDGQpTICNWg",
+      "name": "アーニャ・メルフィッサ",
+      "enName": "Anya Melfissa",
+      "unit": "ホロライブ holoro",
+      "birthday": "03-12",
+      "debut": "2020-12-05",
+      "fanName": "Melfriends",
+      "page": "https://hololive.hololivepro.com/talents/anya-melfissa/",
+      "agency": "hololive"
+    },
+    {
+      "id": "UChgTyjG-pdNvxxhdsXfHQ5Q",
+      "name": "パヴォリア・レイネ",
+      "enName": "Pavolia Reine",
+      "unit": "ホロライブ holoro",
+      "birthday": "09-09",
+      "debut": "2020-12-06",
+      "fanName": "MERAKyats Merak（孔雀）とrakyat（人々、民衆）を合わせた造語で「孔雀の民」という意味になります。”merakyat”という単語自体には「偉ぶらない」「大衆的」という意味があります。配信終わりの挨拶”Salam MERAKyats”は「MERAKyatsの皆さん、ごきげんよう」というような意味になります",
+      "page": "https://hololive.hololivepro.com/talents/pavolia-reine/",
+      "agency": "hololive"
+    },
+    {
+      "id": "UC8rcEBzJSleTkf_-agPM20g",
+      "name": "IRyS",
+      "enName": "IRyS",
+      "unit": "ホロライブ -Promise-",
+      "birthday": "03-07",
+      "debut": "",
+      "fanName": "IRyStocrats",
+      "page": "https://hololive.hololivepro.com/talents/irys/",
+      "agency": "hololive"
+    },
+    {
+      "id": "UCmbs8T6MWqUHP1tIQvSgKrg",
+      "name": "オーロ・クロニー",
+      "enName": "Ouro Kronii",
+      "unit": "ホロライブ -Promise-",
+      "birthday": "03-14",
+      "debut": "2021-08-23",
+      "fanName": "Kronies",
+      "page": "https://hololive.hololivepro.com/talents/ouro-kronii/",
+      "agency": "hololive"
+    },
+    {
+      "id": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
+      "name": "ハコス・ベールズ",
+      "enName": "Hakos Baelz",
+      "unit": "ホロライブ -Promise-",
+      "birthday": "02-29",
+      "debut": "2021-08-23",
+      "fanName": "Brats",
+      "page": "https://hololive.hololivepro.com/talents/hakos-baelz/",
       "agency": "hololive"
     },
     {
@@ -432,72 +564,6 @@
       "agency": "hololive"
     },
     {
-      "id": "UCOyYb1c43VlX9rc_lT6NKQw",
-      "name": "アユンダ・リス",
-      "enName": "Ayunda Risu",
-      "unit": "ホロライブ AREA15",
-      "birthday": "01-15",
-      "debut": "2020-04-10",
-      "fanName": "Risuners",
-      "page": "https://hololive.hololivepro.com/talents/ayunda-risu/",
-      "agency": "hololive"
-    },
-    {
-      "id": "UCP0BspO_AMEe3aQqqpo89Dg",
-      "name": "ムーナ・ホシノヴァ",
-      "enName": "Moona Hoshinova",
-      "unit": "ホロライブ AREA15",
-      "birthday": "02-15",
-      "debut": "2020-04-11",
-      "fanName": "Moonafic",
-      "page": "https://hololive.hololivepro.com/talents/moona-hoshinova/",
-      "agency": "hololive"
-    },
-    {
-      "id": "UCAoy6rzhSf4ydcYjJw3WoVg",
-      "name": "アイラニ・イオフィフティーン",
-      "enName": "Airani Iofifteen",
-      "unit": "ホロライブ AREA15",
-      "birthday": "07-15",
-      "debut": "2020-04-12",
-      "fanName": "IOFORIA",
-      "page": "https://hololive.hololivepro.com/talents/airani-iofifteen/",
-      "agency": "hololive"
-    },
-    {
-      "id": "UCYz_5n-uDuChHtLo7My1HnQ",
-      "name": "クレイジー・オリー",
-      "enName": "Kureiji Ollie",
-      "unit": "ホロライブ holoro",
-      "birthday": "10-13",
-      "debut": "2020-12-04",
-      "fanName": "ZOMRADE",
-      "page": "https://hololive.hololivepro.com/talents/kureiji-ollie/",
-      "agency": "hololive"
-    },
-    {
-      "id": "UC727SQYUvx5pDDGQpTICNWg",
-      "name": "アーニャ・メルフィッサ",
-      "enName": "Anya Melfissa",
-      "unit": "ホロライブ holoro",
-      "birthday": "03-12",
-      "debut": "2020-12-05",
-      "fanName": "Melfriends",
-      "page": "https://hololive.hololivepro.com/talents/anya-melfissa/",
-      "agency": "hololive"
-    },
-    {
-      "id": "UChgTyjG-pdNvxxhdsXfHQ5Q",
-      "name": "パヴォリア・レイネ",
-      "enName": "Pavolia Reine",
-      "unit": "ホロライブ holoro",
-      "birthday": "09-09",
-      "debut": "2020-12-06",
-      "fanName": "MERAKyats Merak（孔雀）とrakyat（人々、民衆）を合わせた造語で「孔雀の民」という意味になります。”merakyat”という単語自体には「偉ぶらない」「大衆的」という意味があります。配信終わりの挨拶”Salam MERAKyats”は「MERAKyatsの皆さん、ごきげんよう」というような意味になります",
-      "page": "https://hololive.hololivepro.com/talents/pavolia-reine/",
-      "agency": "hololive"
-    },
-    {
       "id": "UCTvHWSfBZgtxE4sILOaurIQ",
       "name": "ベスティア・ゼータ",
       "enName": "Vestia Zeta",
@@ -528,72 +594,6 @@
       "debut": "2022-03-27",
       "fanName": "Kobokerz",
       "page": "https://hololive.hololivepro.com/talents/kobo-kanaeru/",
-      "agency": "hololive"
-    },
-    {
-      "id": "UCL_qhgtOy0dy1Agp8vkySQg",
-      "name": "森カリオペ",
-      "enName": "Mori Calliope",
-      "unit": "ホロライブ -Myth-",
-      "birthday": "04-04",
-      "debut": "2020-09-12",
-      "fanName": "Dead Beats (デッドビーツ)",
-      "page": "https://hololive.hololivepro.com/talents/mori-calliope/",
-      "agency": "hololive"
-    },
-    {
-      "id": "UCHsx4Hqa-1ORjQTh9TYDhww",
-      "name": "小鳥遊キアラ",
-      "enName": "Takanashi Kiara",
-      "unit": "ホロライブ -Myth-",
-      "birthday": "07-06",
-      "debut": "2020-09-12",
-      "fanName": "KFP",
-      "page": "https://hololive.hololivepro.com/talents/takanashi-kiara/",
-      "agency": "hololive"
-    },
-    {
-      "id": "UCMwGHR0BTZuLsmjY_NT5Pwg",
-      "name": "一伊那尓栖",
-      "enName": "Ninomae Ina'nis",
-      "unit": "ホロライブ -Myth-",
-      "birthday": "05-20",
-      "debut": "2020-09-13",
-      "fanName": "Tentacult",
-      "page": "https://hololive.hololivepro.com/talents/ninomae-inanis/",
-      "agency": "hololive"
-    },
-    {
-      "id": "UC8rcEBzJSleTkf_-agPM20g",
-      "name": "IRyS",
-      "enName": "IRyS",
-      "unit": "ホロライブ -Promise-",
-      "birthday": "03-07",
-      "debut": "",
-      "fanName": "IRyStocrats",
-      "page": "https://hololive.hololivepro.com/talents/irys/",
-      "agency": "hololive"
-    },
-    {
-      "id": "UCmbs8T6MWqUHP1tIQvSgKrg",
-      "name": "オーロ・クロニー",
-      "enName": "Ouro Kronii",
-      "unit": "ホロライブ -Promise-",
-      "birthday": "03-14",
-      "debut": "2021-08-23",
-      "fanName": "Kronies",
-      "page": "https://hololive.hololivepro.com/talents/ouro-kronii/",
-      "agency": "hololive"
-    },
-    {
-      "id": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
-      "name": "ハコス・ベールズ",
-      "enName": "Hakos Baelz",
-      "unit": "ホロライブ -Promise-",
-      "birthday": "02-29",
-      "debut": "2021-08-23",
-      "fanName": "Brats",
-      "page": "https://hololive.hololivepro.com/talents/hakos-baelz/",
       "agency": "hololive"
     },
     {
@@ -652,50 +652,6 @@
       "agency": "hololive"
     },
     {
-      "id": "UCW5uhrG1eCBYditmhL0Ykjw",
-      "name": "エリザベス・ローズ・ブラッドフレイム",
-      "enName": "Elizabeth Rose Bloodflame",
-      "unit": "ホロライブ -Justice-",
-      "birthday": "04-25",
-      "debut": "2024-06-22",
-      "fanName": "",
-      "page": "https://hololive.hololivepro.com/talents/elizabeth-rose-bloodflame/",
-      "agency": "hololive"
-    },
-    {
-      "id": "UCDHABijvPBnJm7F-KlNME3w",
-      "name": "ジジ・ムリン",
-      "enName": "Gigi Murin",
-      "unit": "ホロライブ -Justice-",
-      "birthday": "10-18",
-      "debut": "2024-06-22",
-      "fanName": "",
-      "page": "https://hololive.hololivepro.com/talents/gigi-murin/",
-      "agency": "hololive"
-    },
-    {
-      "id": "UCvN5h1ShZtc7nly3pezRayg",
-      "name": "セシリア・イマーグリーン",
-      "enName": "Cecilia Immergreen",
-      "unit": "ホロライブ -Justice-",
-      "birthday": "11-11",
-      "debut": "2024-06-23",
-      "fanName": "",
-      "page": "https://hololive.hololivepro.com/talents/cecilia-immergreen/",
-      "agency": "hololive"
-    },
-    {
-      "id": "UCl69AEx4MdqMZH7Jtsm7Tig",
-      "name": "ラオーラ・パンテーラ",
-      "enName": "Raora Panthera",
-      "unit": "ホロライブ -Justice-",
-      "birthday": "05-11",
-      "debut": "2024-06-23",
-      "fanName": "",
-      "page": "https://hololive.hololivepro.com/talents/raora-panthera/",
-      "agency": "hololive"
-    },
-    {
       "handle": "@OtonoseKanade",
       "name": "音乃瀬奏",
       "enName": "Otonose Kanade",
@@ -742,6 +698,50 @@
       "page": "https://hololive.hololivepro.com/talents/todoroki-hajime/",
       "agency": "hololive",
       "id": "UC1iA6_NT4mtAcIII6ygrvCw"
+    },
+    {
+      "id": "UCW5uhrG1eCBYditmhL0Ykjw",
+      "name": "エリザベス・ローズ・ブラッドフレイム",
+      "enName": "Elizabeth Rose Bloodflame",
+      "unit": "ホロライブ -Justice-",
+      "birthday": "04-25",
+      "debut": "2024-06-22",
+      "fanName": "",
+      "page": "https://hololive.hololivepro.com/talents/elizabeth-rose-bloodflame/",
+      "agency": "hololive"
+    },
+    {
+      "id": "UCDHABijvPBnJm7F-KlNME3w",
+      "name": "ジジ・ムリン",
+      "enName": "Gigi Murin",
+      "unit": "ホロライブ -Justice-",
+      "birthday": "10-18",
+      "debut": "2024-06-22",
+      "fanName": "",
+      "page": "https://hololive.hololivepro.com/talents/gigi-murin/",
+      "agency": "hololive"
+    },
+    {
+      "id": "UCvN5h1ShZtc7nly3pezRayg",
+      "name": "セシリア・イマーグリーン",
+      "enName": "Cecilia Immergreen",
+      "unit": "ホロライブ -Justice-",
+      "birthday": "11-11",
+      "debut": "2024-06-23",
+      "fanName": "",
+      "page": "https://hololive.hololivepro.com/talents/cecilia-immergreen/",
+      "agency": "hololive"
+    },
+    {
+      "id": "UCl69AEx4MdqMZH7Jtsm7Tig",
+      "name": "ラオーラ・パンテーラ",
+      "enName": "Raora Panthera",
+      "unit": "ホロライブ -Justice-",
+      "birthday": "05-11",
+      "debut": "2024-06-23",
+      "fanName": "",
+      "page": "https://hololive.hololivepro.com/talents/raora-panthera/",
+      "agency": "hololive"
     },
     {
       "id": "UC9LSiN9hXI55svYEBrrK-tw",
@@ -1327,18 +1327,6 @@
       "agency": "nijisanji"
     },
     {
-      "id": "UChUJbHiTVeGrSkTdBzVfNCQ",
-      "name": "ジョー・力一",
-      "enName": "Joe Rikiichi",
-      "unit": "",
-      "birthday": "10-01",
-      "debut": "2018-08-31",
-      "fanName": "ジョー児",
-      "color": "#D598DD",
-      "page": "https://www.nijisanji.jp/talents/l/joe-rikiichi",
-      "agency": "nijisanji"
-    },
-    {
       "id": "UC4l9gz3q65lTBFfFtW5LLeA",
       "name": "渡会雲雀",
       "enName": "Watarai Hibari",
@@ -1348,6 +1336,18 @@
       "fanName": "ひばりすた",
       "color": "#192332",
       "page": "https://www.nijisanji.jp/talents/l/hibari-watarai",
+      "agency": "nijisanji"
+    },
+    {
+      "id": "UChUJbHiTVeGrSkTdBzVfNCQ",
+      "name": "ジョー・力一",
+      "enName": "Joe Rikiichi",
+      "unit": "",
+      "birthday": "10-01",
+      "debut": "2018-08-31",
+      "fanName": "ジョー児",
+      "color": "#D598DD",
+      "page": "https://www.nijisanji.jp/talents/l/joe-rikiichi",
       "agency": "nijisanji"
     },
     {
@@ -1363,18 +1363,6 @@
       "agency": "nijisanji"
     },
     {
-      "id": "UCjlmCrq4TP1I4xguOtJ-31w",
-      "name": "でびでび・でびる",
-      "enName": "Debidebi Debiru",
-      "unit": "",
-      "birthday": "12-18",
-      "debut": "2018-08-31",
-      "fanName": "けいやくしゃ",
-      "color": "#444C7D",
-      "page": "https://www.nijisanji.jp/talents/l/debidebi-debiru",
-      "agency": "nijisanji"
-    },
-    {
       "id": "UCR6qhsLpn62WVxCBK1dkLow",
       "name": "エナー・アールウェット",
       "enName": "Enna Alouette",
@@ -1384,6 +1372,18 @@
       "fanName": "",
       "color": "#858ED1",
       "page": "https://www.nijisanji.jp/talents/l/enna-alouette",
+      "agency": "nijisanji"
+    },
+    {
+      "id": "UCjlmCrq4TP1I4xguOtJ-31w",
+      "name": "でびでび・でびる",
+      "enName": "Debidebi Debiru",
+      "unit": "",
+      "birthday": "12-18",
+      "debut": "2018-08-31",
+      "fanName": "けいやくしゃ",
+      "color": "#444C7D",
+      "page": "https://www.nijisanji.jp/talents/l/debidebi-debiru",
       "agency": "nijisanji"
     },
     {
@@ -1891,18 +1891,6 @@
       "agency": "nijisanji"
     },
     {
-      "id": "UCUP8TmlO7NNra88AMqGU_vQ",
-      "name": "小清水透",
-      "enName": "Koshimizu Toru",
-      "unit": "",
-      "birthday": "06-03",
-      "debut": "2023-01-16",
-      "fanName": "ばぶめいと",
-      "color": "#CDA5FF",
-      "page": "https://www.nijisanji.jp/talents/l/toru-koshimizu",
-      "agency": "nijisanji"
-    },
-    {
       "id": "UChdY64fJb14Nfnbs8EGdQig",
       "name": "叢雲カゲツ",
       "enName": "Murakumo Kagetsu",
@@ -1912,6 +1900,18 @@
       "fanName": "叢人",
       "color": "#6eb487",
       "page": "https://www.nijisanji.jp/talents/l/kagetsu-murakumo",
+      "agency": "nijisanji"
+    },
+    {
+      "id": "UCUP8TmlO7NNra88AMqGU_vQ",
+      "name": "小清水透",
+      "enName": "Koshimizu Toru",
+      "unit": "",
+      "birthday": "06-03",
+      "debut": "2023-01-16",
+      "fanName": "ばぶめいと",
+      "color": "#CDA5FF",
+      "page": "https://www.nijisanji.jp/talents/l/toru-koshimizu",
       "agency": "nijisanji"
     },
     {
@@ -1939,18 +1939,6 @@
       "agency": "nijisanji"
     },
     {
-      "id": "UCXU7YYxy_iQd3ulXyO-zC2w",
-      "name": "伏見ガク",
-      "enName": "Fushimi Gaku",
-      "unit": "",
-      "birthday": "10-05",
-      "debut": "2018-03-15",
-      "fanName": "アクター",
-      "color": "#ffcb5b",
-      "page": "https://www.nijisanji.jp/talents/l/gaku-fushimi",
-      "agency": "nijisanji"
-    },
-    {
       "id": "UCkhViRjLUKgIcVpar9JiNrw",
       "name": "珠乃井ナナ",
       "enName": "Tamanoi Nana",
@@ -1960,6 +1948,18 @@
       "fanName": "ななかま",
       "color": "#63AED9",
       "page": "https://www.nijisanji.jp/talents/l/nana-tamanoi",
+      "agency": "nijisanji"
+    },
+    {
+      "id": "UCXU7YYxy_iQd3ulXyO-zC2w",
+      "name": "伏見ガク",
+      "enName": "Fushimi Gaku",
+      "unit": "",
+      "birthday": "10-05",
+      "debut": "2018-03-15",
+      "fanName": "アクター",
+      "color": "#ffcb5b",
+      "page": "https://www.nijisanji.jp/talents/l/gaku-fushimi",
       "agency": "nijisanji"
     },
     {
@@ -2113,21 +2113,9 @@
       "unit": "",
       "birthday": "07-15",
       "debut": "2024-08-13",
-      "fanName": "",
+      "fanName": "いくラ～",
       "color": "#77B6C2",
       "page": "https://www.nijisanji.jp/talents/l/trout-nagisa",
-      "agency": "nijisanji"
-    },
-    {
-      "id": "UCryOPk2GZ1meIDt53tL30Tw",
-      "name": "鈴木勝",
-      "enName": "Suzuki Masaru",
-      "unit": "",
-      "birthday": "08-09",
-      "debut": "2018-06-03",
-      "fanName": "盟友",
-      "color": "#7B788A",
-      "page": "https://www.nijisanji.jp/talents/l/masaru-suzuki",
       "agency": "nijisanji"
     },
     {
@@ -2140,6 +2128,18 @@
       "fanName": "ヒスナー",
       "color": "#38B48B",
       "page": "https://www.nijisanji.jp/talents/l/hisui-kitakoji",
+      "agency": "nijisanji"
+    },
+    {
+      "id": "UCryOPk2GZ1meIDt53tL30Tw",
+      "name": "鈴木勝",
+      "enName": "Suzuki Masaru",
+      "unit": "",
+      "birthday": "08-09",
+      "debut": "2018-06-03",
+      "fanName": "盟友",
+      "color": "#7B788A",
+      "page": "https://www.nijisanji.jp/talents/l/masaru-suzuki",
       "agency": "nijisanji"
     },
     {
@@ -2239,18 +2239,6 @@
       "agency": "nijisanji"
     },
     {
-      "id": "UCmeyo5pRj_6PXG-CsGUuWWg",
-      "name": "黒井しば",
-      "enName": "Kuroi Shiba",
-      "unit": "",
-      "birthday": "01-11",
-      "debut": "2018-09-25",
-      "fanName": "世話係",
-      "color": "#585C82",
-      "page": "https://www.nijisanji.jp/talents/l/shiba-kuroi",
-      "agency": "nijisanji"
-    },
-    {
       "id": "UCcx3crxPFi006DUhb_YU-tw",
       "name": "北見遊征",
       "enName": "Kitami Yusei",
@@ -2260,6 +2248,18 @@
       "fanName": "",
       "color": "#FF6E1E",
       "page": "https://www.nijisanji.jp/talents/l/yusei-kitami",
+      "agency": "nijisanji"
+    },
+    {
+      "id": "UCmeyo5pRj_6PXG-CsGUuWWg",
+      "name": "黒井しば",
+      "enName": "Kuroi Shiba",
+      "unit": "",
+      "birthday": "01-11",
+      "debut": "2018-09-25",
+      "fanName": "世話係",
+      "color": "#585C82",
+      "page": "https://www.nijisanji.jp/talents/l/shiba-kuroi",
       "agency": "nijisanji"
     },
     {
@@ -2395,18 +2395,6 @@
       "agency": "nijisanji"
     },
     {
-      "id": "UClrQ7xhRBxS_v_-WuudGKmA",
-      "name": "鏑木ろこ",
-      "enName": "Kaburaki Roco",
-      "unit": "",
-      "birthday": "07-18",
-      "debut": "2023-01-16",
-      "fanName": "アミューズメイト",
-      "color": "#198CAA",
-      "page": "https://www.nijisanji.jp/talents/l/roco-kaburaki",
-      "agency": "nijisanji"
-    },
-    {
       "id": "UCzsCWYuvPUky3-DKzphYbEw",
       "name": "司賀りこ",
       "enName": "Shiga Riko",
@@ -2416,6 +2404,18 @@
       "fanName": "りこりすと",
       "color": "#FFE36C",
       "page": "https://www.nijisanji.jp/talents/l/riko-shiga",
+      "agency": "nijisanji"
+    },
+    {
+      "id": "UClrQ7xhRBxS_v_-WuudGKmA",
+      "name": "鏑木ろこ",
+      "enName": "Kaburaki Roco",
+      "unit": "",
+      "birthday": "07-18",
+      "debut": "2023-01-16",
+      "fanName": "アミューズメイト",
+      "color": "#198CAA",
+      "page": "https://www.nijisanji.jp/talents/l/roco-kaburaki",
       "agency": "nijisanji"
     },
     {
@@ -2455,18 +2455,6 @@
       "agency": "nijisanji"
     },
     {
-      "id": "UCpNH2Zk2gw3JBjWAKSyZcQQ",
-      "name": "エリー・コニファー",
-      "enName": "Eli Conifer",
-      "unit": "",
-      "birthday": "09-27",
-      "debut": "2019-08-08",
-      "fanName": "エリ草",
-      "color": "#dafff9",
-      "page": "https://www.nijisanji.jp/talents/l/eli-conifer",
-      "agency": "nijisanji"
-    },
-    {
       "id": "UCKpKC3M5fkcEvtOr06dmYlA",
       "name": "ユウ Q ウィルソン",
       "enName": "Yu Q. Wilson",
@@ -2479,15 +2467,15 @@
       "agency": "nijisanji"
     },
     {
-      "id": "UCl1oLKcAq93p-pwKfDGhiYQ",
-      "name": "えま★おうがすと",
-      "enName": "Emma August",
+      "id": "UCpNH2Zk2gw3JBjWAKSyZcQQ",
+      "name": "エリー・コニファー",
+      "enName": "Eli Conifer",
       "unit": "",
-      "birthday": "08-08",
-      "debut": "2019-11-01",
-      "fanName": "下僕",
-      "color": "#b32f51",
-      "page": "https://www.nijisanji.jp/talents/l/emma-august",
+      "birthday": "09-27",
+      "debut": "2019-08-08",
+      "fanName": "エリ草",
+      "color": "#dafff9",
+      "page": "https://www.nijisanji.jp/talents/l/eli-conifer",
       "agency": "nijisanji"
     },
     {
@@ -2500,6 +2488,18 @@
       "fanName": "",
       "color": "#D5345E",
       "page": "https://www.nijisanji.jp/talents/l/ver-vermillion",
+      "agency": "nijisanji"
+    },
+    {
+      "id": "UCl1oLKcAq93p-pwKfDGhiYQ",
+      "name": "えま★おうがすと",
+      "enName": "Emma August",
+      "unit": "",
+      "birthday": "08-08",
+      "debut": "2019-11-01",
+      "fanName": "下僕",
+      "color": "#b32f51",
+      "page": "https://www.nijisanji.jp/talents/l/emma-august",
       "agency": "nijisanji"
     },
     {
@@ -2557,7 +2557,7 @@
       "unit": "",
       "birthday": "11-22",
       "debut": "2026-08-27",
-      "fanName": "",
+      "fanName": "虎っ子",
       "color": "#e4d571",
       "page": "https://www.nijisanji.jp/talents/l/taiga-kaminaga",
       "agency": "nijisanji"
@@ -2659,6 +2659,18 @@
       "agency": "nijisanji"
     },
     {
+      "id": "UCzHiiP2r1zyTr8A1-6HtQtw",
+      "name": "山田龍一郎",
+      "enName": "Yamada Ryuichiro",
+      "unit": "",
+      "birthday": "07-06",
+      "debut": "2026-08-27",
+      "fanName": "山田のファン",
+      "color": "#82acc8",
+      "page": "https://www.nijisanji.jp/talents/l/ryuichiro-yamada",
+      "agency": "nijisanji"
+    },
+    {
       "id": "UCtAvQ5U0aXyKwm2i4GqFgJg",
       "name": "春崎エアル",
       "enName": "Harusaki Air",
@@ -2668,18 +2680,6 @@
       "fanName": "春の民",
       "color": "#4B5F9E",
       "page": "https://www.nijisanji.jp/talents/l/air-harusaki",
-      "agency": "nijisanji"
-    },
-    {
-      "id": "UCzHiiP2r1zyTr8A1-6HtQtw",
-      "name": "山田龍一郎",
-      "enName": "Yamada Ryuichiro",
-      "unit": "",
-      "birthday": "07-06",
-      "debut": "2026-08-27",
-      "fanName": "",
-      "color": "#82acc8",
-      "page": "https://www.nijisanji.jp/talents/l/ryuichiro-yamada",
       "agency": "nijisanji"
     },
     {
@@ -2719,6 +2719,18 @@
       "agency": "nijisanji"
     },
     {
+      "id": "UC_4QF0dL-9XI9VajsNkMtmQ",
+      "name": "Rei7",
+      "enName": "Reina",
+      "unit": "",
+      "birthday": "07-27",
+      "debut": "2026-04-19",
+      "fanName": "Ris7",
+      "color": "#4bb3ce",
+      "page": "https://www.nijisanji.jp/talents/l/reina",
+      "agency": "nijisanji"
+    },
+    {
       "id": "UCmUjjW5zF1MMOhYUwwwQv9Q",
       "name": "宇志海いちご",
       "enName": "Ushimi Ichigo",
@@ -2731,15 +2743,15 @@
       "agency": "nijisanji"
     },
     {
-      "id": "UC_4QF0dL-9XI9VajsNkMtmQ",
-      "name": "Rei7",
-      "enName": "Reina",
+      "id": "UCnbJ8LTbHrsRgqkxwJXCU8w",
+      "name": "立伝都々",
+      "enName": "Tachitsute Toto",
       "unit": "",
-      "birthday": "07-27",
-      "debut": "2026-04-19",
-      "fanName": "",
-      "color": "#4bb3ce",
-      "page": "https://www.nijisanji.jp/talents/l/reina",
+      "birthday": "04-20",
+      "debut": "2023-11-21",
+      "fanName": "たちつてともだち",
+      "color": "#C31E5A",
+      "page": "https://www.nijisanji.jp/talents/l/toto-tachitsute",
       "agency": "nijisanji"
     },
     {
@@ -2752,18 +2764,6 @@
       "fanName": "",
       "color": "#5ac8ff",
       "page": "https://www.nijisanji.jp/talents/l/min-suha",
-      "agency": "nijisanji"
-    },
-    {
-      "id": "UCnbJ8LTbHrsRgqkxwJXCU8w",
-      "name": "立伝都々",
-      "enName": "Tachitsute Toto",
-      "unit": "",
-      "birthday": "04-20",
-      "debut": "2023-11-21",
-      "fanName": "たちつてともだち",
-      "color": "#C31E5A",
-      "page": "https://www.nijisanji.jp/talents/l/toto-tachitsute",
       "agency": "nijisanji"
     },
     {
@@ -2845,7 +2845,7 @@
       "unit": "",
       "birthday": "03-27",
       "debut": "2025-08-14",
-      "fanName": "",
+      "fanName": "ねこまたんとう",
       "color": "#FF8C73",
       "page": "https://www.nijisanji.jp/talents/l/miku-nekoyashiki",
       "agency": "nijisanji"
@@ -2857,7 +2857,7 @@
       "unit": "",
       "birthday": "12-23",
       "debut": "2025-09-17",
-      "fanName": "",
+      "fanName": "くらすみゃいと",
       "color": "#e5e2f6",
       "page": "https://www.nijisanji.jp/talents/l/isumi-shirose",
       "agency": "nijisanji"
@@ -2869,21 +2869,9 @@
       "unit": "",
       "birthday": "10-09",
       "debut": "2026-01-29",
-      "fanName": "",
+      "fanName": "水飲み隊",
       "color": "#FF8184",
       "page": "https://www.nijisanji.jp/talents/l/madoka-minamo",
-      "agency": "nijisanji"
-    },
-    {
-      "id": "UCvmppcdYf4HOv-tFQhHHJMA",
-      "name": "モイラ",
-      "enName": "Moira",
-      "unit": "",
-      "birthday": "02-10",
-      "debut": "2018-02-01",
-      "fanName": "こいぬ",
-      "color": "#91abd0",
-      "page": "https://www.nijisanji.jp/talents/l/moira",
       "agency": "nijisanji"
     },
     {
@@ -2899,13 +2887,25 @@
       "agency": "nijisanji"
     },
     {
+      "id": "UCvmppcdYf4HOv-tFQhHHJMA",
+      "name": "モイラ",
+      "enName": "Moira",
+      "unit": "",
+      "birthday": "02-10",
+      "debut": "2018-02-01",
+      "fanName": "こいぬ",
+      "color": "#91abd0",
+      "page": "https://www.nijisanji.jp/talents/l/moira",
+      "agency": "nijisanji"
+    },
+    {
       "id": "UCam_xf14FPFsRshFTj4wkHw",
       "name": "白砂あやね",
       "enName": "Shirasa Ayane",
       "unit": "",
       "birthday": "04-09",
       "debut": "2026-01-29",
-      "fanName": "",
+      "fanName": "海月花学院美術部",
       "color": "#54A2E5",
       "page": "https://www.nijisanji.jp/talents/l/ayane-shirasa",
       "agency": "nijisanji"
@@ -2917,7 +2917,7 @@
       "unit": "",
       "birthday": "07-02",
       "debut": "2025-09-17",
-      "fanName": "",
+      "fanName": "れおこるか",
       "color": "#eeb1cc",
       "page": "https://www.nijisanji.jp/talents/l/reo-sumeragi",
       "agency": "nijisanji"
@@ -2929,7 +2929,7 @@
       "unit": "",
       "birthday": "06-01",
       "debut": "2025-08-14",
-      "fanName": "",
+      "fanName": "かたつむり組",
       "color": "#FFE673",
       "page": "https://www.nijisanji.jp/talents/l/mikaru-kadou",
       "agency": "nijisanji"
@@ -2947,6 +2947,18 @@
       "agency": "nijisanji"
     },
     {
+      "id": "UCcswLVd6KGBf5mIdzeO83bA",
+      "name": "花籠つばさ",
+      "enName": "Hanakago Tsubasa",
+      "unit": "",
+      "birthday": "05-28",
+      "debut": "2025-09-17",
+      "fanName": "翼推部",
+      "color": "#818fbf",
+      "page": "https://www.nijisanji.jp/talents/l/tsubasa-hanakago",
+      "agency": "nijisanji"
+    },
+    {
       "id": "UCrhhJPNsOqzNIkUfTABoSpg",
       "name": "ハ ユン",
       "enName": "Ha Yun",
@@ -2959,25 +2971,13 @@
       "agency": "nijisanji"
     },
     {
-      "id": "UCcswLVd6KGBf5mIdzeO83bA",
-      "name": "花籠つばさ",
-      "enName": "Hanakago Tsubasa",
-      "unit": "",
-      "birthday": "05-28",
-      "debut": "2025-09-17",
-      "fanName": "",
-      "color": "#818fbf",
-      "page": "https://www.nijisanji.jp/talents/l/tsubasa-hanakago",
-      "agency": "nijisanji"
-    },
-    {
       "id": "UCFimqykDM5g9a5KxlW_e7ZQ",
       "name": "男虎",
       "enName": "Onotora",
       "unit": "",
       "birthday": "08-20",
       "debut": "2026-04-19",
-      "fanName": "",
+      "fanName": "オノヘッズ",
       "color": "#442657",
       "page": "https://www.nijisanji.jp/talents/l/onotora",
       "agency": "nijisanji"
@@ -2989,7 +2989,7 @@
       "unit": "",
       "birthday": "01-05",
       "debut": "2026-04-19",
-      "fanName": "",
+      "fanName": "あゆめいと",
       "color": "#543298",
       "page": "https://www.nijisanji.jp/talents/l/ayumu-senri",
       "agency": "nijisanji"
@@ -3001,7 +3001,7 @@
       "unit": "",
       "birthday": "11-18",
       "debut": "2026-04-19",
-      "fanName": "",
+      "fanName": "つかズ",
       "color": "#4a4a5c",
       "page": "https://www.nijisanji.jp/talents/l/daichi-tsukahara",
       "agency": "nijisanji"
@@ -3025,7 +3025,7 @@
       "unit": "",
       "birthday": "05-10",
       "debut": "2025-08-14",
-      "fanName": "",
+      "fanName": "のの班",
       "color": "#7DC7B0",
       "page": "https://www.nijisanji.jp/talents/l/nonoha-togawa",
       "agency": "nijisanji"
@@ -3037,7 +3037,7 @@
       "unit": "",
       "birthday": "02-25",
       "debut": "2026-07-21",
-      "fanName": "",
+      "fanName": "ぷりとも",
       "color": "#FFCEF1",
       "page": "https://www.nijisanji.jp/talents/l/purin-lala-mode",
       "agency": "nijisanji"
@@ -3049,7 +3049,7 @@
       "unit": "",
       "birthday": "01-09",
       "debut": "2025-09-17",
-      "fanName": "",
+      "fanName": "しのみーる",
       "color": "#aad9f4",
       "page": "https://www.nijisanji.jp/talents/l/yuno-shinomiya",
       "agency": "nijisanji"
@@ -3085,7 +3085,7 @@
       "unit": "",
       "birthday": "02-23",
       "debut": "2026-04-19",
-      "fanName": "",
+      "fanName": "らりるれよん組",
       "color": "#558e8d",
       "page": "https://www.nijisanji.jp/talents/l/rayon",
       "agency": "nijisanji"
@@ -3097,7 +3097,7 @@
       "unit": "",
       "birthday": "11-29",
       "debut": "2025-08-14",
-      "fanName": "",
+      "fanName": "詩育ニキネキ",
       "color": "#BD81D4",
       "page": "https://www.nijisanji.jp/talents/l/shino-yagyu",
       "agency": "nijisanji"
@@ -3109,7 +3109,7 @@
       "unit": "",
       "birthday": "11-05",
       "debut": "2026-07-21",
-      "fanName": "",
+      "fanName": "元市民",
       "color": "#FFEEA0",
       "page": "https://www.nijisanji.jp/talents/l/pomelo-punch",
       "agency": "nijisanji"
@@ -3121,7 +3121,7 @@
       "unit": "",
       "birthday": "09-12",
       "debut": "2026-04-19",
-      "fanName": "",
+      "fanName": "ここなみん",
       "color": "#4270b2",
       "page": "https://www.nijisanji.jp/talents/l/iruka-kokonami",
       "agency": "nijisanji"
@@ -3169,7 +3169,7 @@
       "unit": "",
       "birthday": "12-19",
       "debut": "2026-04-19",
-      "fanName": "",
+      "fanName": "かくにーず",
       "color": "#cc8f7a",
       "page": "https://www.nijisanji.jp/talents/l/eita-kuri",
       "agency": "nijisanji"
@@ -3284,18 +3284,6 @@
     },
     {
       "id": "dummy",
-      "name": "ロビュスト・ファクトゥール",
-      "enName": "Robuste Facteur",
-      "unit": "",
-      "birthday": "04-23",
-      "debut": "2026-11-27",
-      "fanName": "ファクファミ",
-      "color": "#aed8f9",
-      "page": "https://www.nijisanji.jp/talents/l/robuste-facteur",
-      "agency": "nijisanji"
-    },
-    {
-      "id": "dummy",
       "name": "リュール・ファクトゥール",
       "enName": "Lueur Facteur",
       "unit": "",
@@ -3304,6 +3292,18 @@
       "fanName": "ファクファミ",
       "color": "#ffbdc2",
       "page": "https://www.nijisanji.jp/talents/l/lueur-facteur",
+      "agency": "nijisanji"
+    },
+    {
+      "id": "dummy",
+      "name": "ロビュスト・ファクトゥール",
+      "enName": "Robuste Facteur",
+      "unit": "",
+      "birthday": "04-23",
+      "debut": "2026-11-27",
+      "fanName": "ファクファミ",
+      "color": "#aed8f9",
+      "page": "https://www.nijisanji.jp/talents/l/robuste-facteur",
       "agency": "nijisanji"
     },
     {
