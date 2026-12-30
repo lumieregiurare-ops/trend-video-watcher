@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-23T07:52:53.456Z",
+  "syncedAt": "2026-12-30T08:10:26.369Z",
   "report": [
     {
       "agency": "hololive",
@@ -1327,18 +1327,6 @@
       "agency": "nijisanji"
     },
     {
-      "id": "UC4l9gz3q65lTBFfFtW5LLeA",
-      "name": "渡会雲雀",
-      "enName": "Watarai Hibari",
-      "unit": "",
-      "birthday": "09-23",
-      "debut": "2022-07-13",
-      "fanName": "ひばりすた",
-      "color": "#192332",
-      "page": "https://www.nijisanji.jp/talents/l/hibari-watarai",
-      "agency": "nijisanji"
-    },
-    {
       "id": "UChUJbHiTVeGrSkTdBzVfNCQ",
       "name": "ジョー・力一",
       "enName": "Joe Rikiichi",
@@ -1348,6 +1336,18 @@
       "fanName": "ジョー児",
       "color": "#D598DD",
       "page": "https://www.nijisanji.jp/talents/l/joe-rikiichi",
+      "agency": "nijisanji"
+    },
+    {
+      "id": "UC4l9gz3q65lTBFfFtW5LLeA",
+      "name": "渡会雲雀",
+      "enName": "Watarai Hibari",
+      "unit": "",
+      "birthday": "09-23",
+      "debut": "2022-07-13",
+      "fanName": "ひばりすた",
+      "color": "#192332",
+      "page": "https://www.nijisanji.jp/talents/l/hibari-watarai",
       "agency": "nijisanji"
     },
     {
@@ -1555,18 +1555,6 @@
       "agency": "nijisanji"
     },
     {
-      "id": "UCIeSUTOTkF9Hs7q3SGcO-Ow",
-      "name": "エリーラ ペンドラ",
-      "enName": "Elira Pendora",
-      "unit": "NIJISANJI EN",
-      "birthday": "",
-      "debut": "2021-05-16",
-      "fanName": "",
-      "color": "#95C8D8",
-      "page": "https://www.nijisanji.jp/talents/l/elira-pendora",
-      "agency": "nijisanji"
-    },
-    {
       "id": "UCgZ0pH7j6c9z-pkOG3PYw1Q",
       "name": "星導ショウ",
       "enName": "Hoshirube Sho",
@@ -1576,6 +1564,18 @@
       "fanName": "インショウ派",
       "color": "#a58cdc",
       "page": "https://www.nijisanji.jp/talents/l/sho-hoshirube",
+      "agency": "nijisanji"
+    },
+    {
+      "id": "UCIeSUTOTkF9Hs7q3SGcO-Ow",
+      "name": "エリーラ ペンドラ",
+      "enName": "Elira Pendora",
+      "unit": "NIJISANJI EN",
+      "birthday": "",
+      "debut": "2021-05-16",
+      "fanName": "",
+      "color": "#95C8D8",
+      "page": "https://www.nijisanji.jp/talents/l/elira-pendora",
       "agency": "nijisanji"
     },
     {
@@ -1963,6 +1963,18 @@
       "agency": "nijisanji"
     },
     {
+      "id": "UC1vawzfbCnRpHT9SJ5pHlHw",
+      "name": "赤城ウェン",
+      "enName": "Akagi Wen",
+      "unit": "",
+      "birthday": "12-06",
+      "debut": "2023-03-30",
+      "fanName": "ぎゃうちゃんズ",
+      "color": "#ff8c9b",
+      "page": "https://www.nijisanji.jp/talents/l/wen-akagi",
+      "agency": "nijisanji"
+    },
+    {
       "id": "UC8SJPcLpIM3x8RdBJFfiluw",
       "name": "魁星",
       "enName": "Kaisei",
@@ -1984,18 +1996,6 @@
       "fanName": "監督くん・監督ちゃん",
       "color": "#FF8C3C",
       "page": "https://www.nijisanji.jp/talents/l/rika-igarashi",
-      "agency": "nijisanji"
-    },
-    {
-      "id": "UC1vawzfbCnRpHT9SJ5pHlHw",
-      "name": "赤城ウェン",
-      "enName": "Akagi Wen",
-      "unit": "",
-      "birthday": "12-06",
-      "debut": "2023-03-30",
-      "fanName": "ぎゃうちゃんズ",
-      "color": "#ff8c9b",
-      "page": "https://www.nijisanji.jp/talents/l/wen-akagi",
       "agency": "nijisanji"
     },
     {
@@ -2083,18 +2083,6 @@
       "agency": "nijisanji"
     },
     {
-      "id": "UCCHH0nWYXFZmtDS_4tvMxHQ",
-      "name": "ヤン ナリ",
-      "enName": "Yang Nari",
-      "unit": "",
-      "birthday": "",
-      "debut": "2020-10-14",
-      "fanName": "",
-      "color": "#FAD1D6",
-      "page": "https://www.nijisanji.jp/talents/l/yang-nari",
-      "agency": "nijisanji"
-    },
-    {
       "id": "UCtpB6Bvhs1Um93ziEDACQ8g",
       "name": "森中花咲",
       "enName": "Morinaka Kazaki",
@@ -2104,6 +2092,18 @@
       "fanName": "くまさんず",
       "color": "#c8f39a",
       "page": "https://www.nijisanji.jp/talents/l/kazaki-morinaka",
+      "agency": "nijisanji"
+    },
+    {
+      "id": "UCCHH0nWYXFZmtDS_4tvMxHQ",
+      "name": "ヤン ナリ",
+      "enName": "Yang Nari",
+      "unit": "",
+      "birthday": "",
+      "debut": "2020-10-14",
+      "fanName": "",
+      "color": "#FAD1D6",
+      "page": "https://www.nijisanji.jp/talents/l/yang-nari",
       "agency": "nijisanji"
     },
     {
@@ -2251,18 +2251,6 @@
       "agency": "nijisanji"
     },
     {
-      "id": "UCmeyo5pRj_6PXG-CsGUuWWg",
-      "name": "黒井しば",
-      "enName": "Kuroi Shiba",
-      "unit": "",
-      "birthday": "01-11",
-      "debut": "2018-09-25",
-      "fanName": "世話係",
-      "color": "#585C82",
-      "page": "https://www.nijisanji.jp/talents/l/shiba-kuroi",
-      "agency": "nijisanji"
-    },
-    {
       "id": "UCkQ8i_cz0prqdo9jj__L93Q",
       "name": "酒寄颯馬",
       "enName": "Sakayori Soma",
@@ -2272,6 +2260,18 @@
       "fanName": "",
       "color": "#BA6EA5",
       "page": "https://www.nijisanji.jp/talents/l/soma-sakayori",
+      "agency": "nijisanji"
+    },
+    {
+      "id": "UCmeyo5pRj_6PXG-CsGUuWWg",
+      "name": "黒井しば",
+      "enName": "Kuroi Shiba",
+      "unit": "",
+      "birthday": "01-11",
+      "debut": "2018-09-25",
+      "fanName": "世話係",
+      "color": "#585C82",
+      "page": "https://www.nijisanji.jp/talents/l/shiba-kuroi",
       "agency": "nijisanji"
     },
     {
@@ -2335,18 +2335,6 @@
       "agency": "nijisanji"
     },
     {
-      "id": "UCtHY-tP0dyykhTRMmnfPs_g",
-      "name": "海妹四葉",
-      "enName": "Umise Yotsuha",
-      "unit": "",
-      "birthday": "06-17",
-      "debut": "2022-03-16",
-      "fanName": "シロツメイト",
-      "color": "#ffe632",
-      "page": "https://www.nijisanji.jp/talents/l/yotsuha-umise",
-      "agency": "nijisanji"
-    },
-    {
       "id": "UCwjlRIySBvZ-kLV5bfjya4A",
       "name": "御子神琴音",
       "enName": "Mikogami Kotone",
@@ -2356,6 +2344,18 @@
       "fanName": "",
       "color": "#d0669a",
       "page": "https://www.nijisanji.jp/talents/l/kotone-mikogami",
+      "agency": "nijisanji"
+    },
+    {
+      "id": "UCtHY-tP0dyykhTRMmnfPs_g",
+      "name": "海妹四葉",
+      "enName": "Umise Yotsuha",
+      "unit": "",
+      "birthday": "06-17",
+      "debut": "2022-03-16",
+      "fanName": "シロツメイト",
+      "color": "#ffe632",
+      "page": "https://www.nijisanji.jp/talents/l/yotsuha-umise",
       "agency": "nijisanji"
     },
     {
@@ -2743,18 +2743,6 @@
       "agency": "nijisanji"
     },
     {
-      "id": "UCnbJ8LTbHrsRgqkxwJXCU8w",
-      "name": "立伝都々",
-      "enName": "Tachitsute Toto",
-      "unit": "",
-      "birthday": "04-20",
-      "debut": "2023-11-21",
-      "fanName": "たちつてともだち",
-      "color": "#C31E5A",
-      "page": "https://www.nijisanji.jp/talents/l/toto-tachitsute",
-      "agency": "nijisanji"
-    },
-    {
       "id": "UCUtKkGKef8BYMs3h-3zQm9A",
       "name": "ミン スゥーハ",
       "enName": "Min Suha",
@@ -2764,6 +2752,18 @@
       "fanName": "",
       "color": "#5ac8ff",
       "page": "https://www.nijisanji.jp/talents/l/min-suha",
+      "agency": "nijisanji"
+    },
+    {
+      "id": "UCnbJ8LTbHrsRgqkxwJXCU8w",
+      "name": "立伝都々",
+      "enName": "Tachitsute Toto",
+      "unit": "",
+      "birthday": "04-20",
+      "debut": "2023-11-21",
+      "fanName": "たちつてともだち",
+      "color": "#C31E5A",
+      "page": "https://www.nijisanji.jp/talents/l/toto-tachitsute",
       "agency": "nijisanji"
     },
     {
@@ -2803,18 +2803,6 @@
       "agency": "nijisanji"
     },
     {
-      "id": "UCdh-YF2gTzqDNu0VU9lwPPw",
-      "name": "クロード クローマーク",
-      "enName": "Claude Clawmark",
-      "unit": "NIJISANJI EN",
-      "birthday": "",
-      "debut": "2023-10-26",
-      "fanName": "",
-      "color": "#7D3CAF",
-      "page": "https://www.nijisanji.jp/talents/l/claude-clawmark",
-      "agency": "nijisanji"
-    },
-    {
       "id": "UCyJOgJhgfoVRpFjsBCUmuvg",
       "name": "梢桃音",
       "enName": "Kozue Mone",
@@ -2824,6 +2812,18 @@
       "fanName": "もねゴン",
       "color": "#FFC6E2",
       "page": "https://www.nijisanji.jp/talents/l/mone-kozue",
+      "agency": "nijisanji"
+    },
+    {
+      "id": "UCdh-YF2gTzqDNu0VU9lwPPw",
+      "name": "クロード クローマーク",
+      "enName": "Claude Clawmark",
+      "unit": "NIJISANJI EN",
+      "birthday": "",
+      "debut": "2023-10-26",
+      "fanName": "",
+      "color": "#7D3CAF",
+      "page": "https://www.nijisanji.jp/talents/l/claude-clawmark",
       "agency": "nijisanji"
     },
     {
@@ -2935,18 +2935,6 @@
       "agency": "nijisanji"
     },
     {
-      "id": "UCAQDFeCTVdx90GtwohwjHzQ",
-      "name": "天ヶ瀬むゆ",
-      "enName": "Amagase Muyu",
-      "unit": "",
-      "birthday": "09-11",
-      "debut": "2022-03-16",
-      "fanName": "ふぁむゆ",
-      "color": "#fa5578",
-      "page": "https://www.nijisanji.jp/talents/l/muyu-amagase",
-      "agency": "nijisanji"
-    },
-    {
       "id": "UCcswLVd6KGBf5mIdzeO83bA",
       "name": "花籠つばさ",
       "enName": "Hanakago Tsubasa",
@@ -2956,6 +2944,18 @@
       "fanName": "翼推部",
       "color": "#818fbf",
       "page": "https://www.nijisanji.jp/talents/l/tsubasa-hanakago",
+      "agency": "nijisanji"
+    },
+    {
+      "id": "UCAQDFeCTVdx90GtwohwjHzQ",
+      "name": "天ヶ瀬むゆ",
+      "enName": "Amagase Muyu",
+      "unit": "",
+      "birthday": "09-11",
+      "debut": "2022-03-16",
+      "fanName": "ふぁむゆ",
+      "color": "#fa5578",
+      "page": "https://www.nijisanji.jp/talents/l/muyu-amagase",
       "agency": "nijisanji"
     },
     {
@@ -2983,18 +2983,6 @@
       "agency": "nijisanji"
     },
     {
-      "id": "UC5Qv2tPOI38OcnqOdUKkn7Q",
-      "name": "千凛あゆむ",
-      "enName": "Senri Ayumu",
-      "unit": "",
-      "birthday": "01-05",
-      "debut": "2026-04-19",
-      "fanName": "あゆめいと",
-      "color": "#543298",
-      "page": "https://www.nijisanji.jp/talents/l/ayumu-senri",
-      "agency": "nijisanji"
-    },
-    {
       "id": "UC9HYkiQZ1_b3J_F8gc12eaA",
       "name": "塚原大地",
       "enName": "Tsukahara Daichi",
@@ -3004,6 +2992,18 @@
       "fanName": "つかズ",
       "color": "#4a4a5c",
       "page": "https://www.nijisanji.jp/talents/l/daichi-tsukahara",
+      "agency": "nijisanji"
+    },
+    {
+      "id": "UC5Qv2tPOI38OcnqOdUKkn7Q",
+      "name": "千凛あゆむ",
+      "enName": "Senri Ayumu",
+      "unit": "",
+      "birthday": "01-05",
+      "debut": "2026-04-19",
+      "fanName": "あゆめいと",
+      "color": "#543298",
+      "page": "https://www.nijisanji.jp/talents/l/ayumu-senri",
       "agency": "nijisanji"
     },
     {
